@@ -1,3 +1,5 @@
+
+
 ![AI ixigo Logo](static/ai-ixigo-logo.png)
 
 # AI Claude Document Parser
@@ -36,8 +38,8 @@ F --> G
 
 1. Clone this repository:
    ```
-   git clone https://github.com/ixigo/document-parser.git
-   cd document-parser
+   git clone https://github.com/cohnen/ai-documents-parser.git
+   cd ai-documents-parser
    ```
 
 2. Install the required dependencies:
